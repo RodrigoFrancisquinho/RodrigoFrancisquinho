@@ -4,7 +4,7 @@
 
 Olá! Sou o Rodrigo, estudante do 3.º ano da licenciatura em Desenvolvimento de Software e Aplicações no Iscte-Sintra. Foco o meu trabalho nas áreas de Engenharia de Dados, Análise de Dados / Business Intelligence, Inteligência Artificial e Desenvolvimento Web e Mobile.
 
-Durante o meu percurso académico e prático, desenhei bases de dados relacionais, dimensionais (esquemas em estrela e floco de neve) e NoSQL, desenvolvi pipelines de processamento distribuído e streaming em tempo real, construí modelos preditivos de Machine Learning e criei aplicações completas — desde plataformas web com autenticação e pagamentos até jogos 2D/3D em Java e Flutter.
+Durante o meu percurso académico e prático, desenhei bases de dados relacionais, dimensionais (esquemas em estrela e floco de neve) e NoSQL, desenvolvi pipelines de processamento distribuído e streaming em tempo real, construí modelos preditivos de Machine Learning e criei aplicações.
 
 ### Linguagens de Programação e Web
 <img align="left" alt="Python" title="Python" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
